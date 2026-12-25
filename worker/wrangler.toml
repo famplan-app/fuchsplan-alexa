@@ -1,0 +1,12 @@
+name = "fuchsplan-alexa"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+# Speicher für: Alexa-Nutzer → Familien-Code, Anmelde-Token (kostenloser KV-Speicher)
+[[kv_namespaces]]
+binding = "FP"
+id = "HIER_KV_ID"
+
+[vars]
+# Skill-ID aus der Alexa-Konsole (amzn1.ask.skill....), damit nur euer Skill den Worker nutzen kann
+SKILL_ID = "HIER_SKILL_ID"

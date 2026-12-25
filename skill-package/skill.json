@@ -11,17 +11,34 @@
             "Alexa, frag FuchsPlan, was auf der Liste steht",
             "Alexa, öffne FuchsPlan"
           ],
-          "keywords": ["Einkaufsliste", "Einkaufen", "Familie", "Liste", "Supermarkt"],
+          "keywords": [
+            "Einkaufsliste",
+            "Einkaufen",
+            "Familie",
+            "Liste",
+            "Supermarkt"
+          ],
           "smallIconUri": "https://famplan-app.github.io/FuchsPlan/icon-192.png",
           "largeIconUri": "https://famplan-app.github.io/FuchsPlan/icon-512.png"
         }
       },
       "isAvailableWorldwide": false,
-      "distributionCountries": ["DE", "AT", "CH"],
-      "testingInstructions": "In der FuchsPlan-Web-App (https://famplan-app.github.io/FuchsPlan/alexa.html) mit einem Familien-Code eine Verbindungs-Zahl erzeugen und \"verbinde mit <Zahl>\" sagen. Danach \"setze Milch auf die Liste\".",
+      "distributionCountries": [
+        "DE",
+        "AT",
+        "CH"
+      ],
+      "testingInstructions": "In https://famplan-app.github.io/FuchsPlan/alexa.html mit einem Familien-Code eine Verbindungs-Zahl erzeugen und \"verbinde mit <Zahl>\" sagen. Danach \"setze Milch auf die Liste\".",
       "category": "SHOPPING"
     },
-    "apis": { "custom": {} },
+    "apis": {
+      "custom": {
+        "endpoint": {
+          "uri": "https://fuchsplan-alexa.HIER.workers.dev",
+          "sslCertificateType": "Wildcard"
+        }
+      }
+    },
     "privacyAndCompliance": {
       "allowsPurchases": false,
       "usesPersonalInfo": false,
