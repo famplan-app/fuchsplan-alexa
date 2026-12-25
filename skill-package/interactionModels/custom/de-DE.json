@@ -1,0 +1,33 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "fuchs plan",
+      "intents": [
+        { "name": "AddIntent", "slots": [{ "name": "item", "type": "AMAZON.SearchQuery" }],
+          "samples": [
+            "setze {item} auf die liste", "setz {item} auf die liste", "setze {item} auf die einkaufsliste",
+            "setz {item} drauf", "setze {item} drauf", "schreib {item} auf", "schreibe {item} auf",
+            "füge {item} hinzu", "füg {item} hinzu", "pack {item} auf die liste", "pack {item} drauf",
+            "wir brauchen {item}", "ich brauche {item}", "es fehlt {item}", "es fehlen {item}",
+            "noch {item} bitte", "{item} auf die liste", "{item} auf die einkaufsliste"
+          ] },
+        { "name": "ListIntent", "slots": [],
+          "samples": [
+            "was steht auf der liste", "was steht auf der einkaufsliste", "lies die liste vor", "lies mir die liste vor",
+            "was muss ich einkaufen", "was fehlt", "was brauchen wir", "was ist auf der liste", "liste vorlesen"
+          ] },
+        { "name": "LinkIntent", "slots": [{ "name": "pin", "type": "AMAZON.NUMBER" }],
+          "samples": [
+            "verbinde mit {pin}", "verbinde dich mit {pin}", "verbinden mit {pin}", "verbinden {pin}",
+            "mein code ist {pin}", "der code ist {pin}", "code {pin}", "die zahl ist {pin}", "zahl {pin}"
+          ] },
+        { "name": "AMAZON.HelpIntent", "samples": [] },
+        { "name": "AMAZON.CancelIntent", "samples": [] },
+        { "name": "AMAZON.StopIntent", "samples": [] },
+        { "name": "AMAZON.NavigateHomeIntent", "samples": [] },
+        { "name": "AMAZON.FallbackIntent", "samples": [] }
+      ],
+      "types": []
+    }
+  }
+}

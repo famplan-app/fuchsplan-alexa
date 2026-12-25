@@ -1,0 +1,39 @@
+{
+  "manifest": {
+    "publishingInformation": {
+      "locales": {
+        "de-DE": {
+          "name": "FuchsPlan",
+          "summary": "Eure FuchsPlan-Einkaufsliste per Sprache – für die ganze Familie, auch fürs iPhone.",
+          "description": "Mit FuchsPlan setzt ihr Sachen per Sprache auf eure gemeinsame Familien-Einkaufsliste. Die Liste erscheint sofort in der FuchsPlan-App (Android) und in der FuchsPlan-Web-App (iPhone), sortiert nach eurem Supermarkt.\n\nSo geht's:\n1. In FuchsPlan unter Optionen → Familie auf „Alexa verbinden“ tippen.\n2. Sagen: „Alexa, sag FuchsPlan, verbinde mit“ und die sechsstellige Zahl.\n3. Ab jetzt: „Alexa, sag FuchsPlan, setze Milch und Brot auf die Liste.“\n\nFuchsPlan ist kostenlos, ohne Abo und ohne Werbung.",
+          "examplePhrases": [
+            "Alexa, sag FuchsPlan, setze Milch und Brot auf die Liste",
+            "Alexa, frag FuchsPlan, was auf der Liste steht",
+            "Alexa, öffne FuchsPlan"
+          ],
+          "keywords": ["Einkaufsliste", "Einkaufen", "Familie", "Liste", "Supermarkt"],
+          "smallIconUri": "https://famplan-app.github.io/FuchsPlan/icon-192.png",
+          "largeIconUri": "https://famplan-app.github.io/FuchsPlan/icon-512.png"
+        }
+      },
+      "isAvailableWorldwide": false,
+      "distributionCountries": ["DE", "AT", "CH"],
+      "testingInstructions": "In der FuchsPlan-Web-App (https://famplan-app.github.io/FuchsPlan/alexa.html) mit einem Familien-Code eine Verbindungs-Zahl erzeugen und \"verbinde mit <Zahl>\" sagen. Danach \"setze Milch auf die Liste\".",
+      "category": "SHOPPING"
+    },
+    "apis": { "custom": {} },
+    "privacyAndCompliance": {
+      "allowsPurchases": false,
+      "usesPersonalInfo": false,
+      "isChildDirected": false,
+      "isExportCompliant": true,
+      "containsAds": false,
+      "locales": {
+        "de-DE": {
+          "privacyPolicyUrl": "https://famplan-app.github.io/FuchsPlan/start/datenschutz.html"
+        }
+      }
+    }
+  },
+  "manifestVersion": "1.0"
+}
